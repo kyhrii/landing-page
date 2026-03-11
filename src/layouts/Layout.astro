@@ -1,23 +1,62 @@
+---
+import '../styles/global.css';
+---
 <!doctype html>
-<html lang="en">
+<html class="crt" lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>kyhri</title>
 	</head>
 	<body>
+		<nav class="pl-[20px] pt-[10px] pb-[10px] mt-[20px] mb-[20px] border-t-2 border-b-2 border-solid border-(--accent)">
+			<a class="text-(--foreground) hover:text-(--accent)"> |
+			<a href="/">home</a> |
+			<a href="/about">about me</a> |
+			<a href="/projects">projects</a> |
+			</a>
+		</nav>
 		<slot />
 	</body>
+	<footer class="fixed left-[20px] right-[20px] bottom-[20px] pt-[20px] mt-[40px] border-t-2 border-solid border-(--accent) text-[0.8rem]">
+	made by yours truly, <u>kyhri</u>. source code on <a class="underline decoration-solid" href="https://github.com/kyhrii/placeholder">github</a>
+</footer>
 </html>
 
 <style>
 	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
+	/* a {
+		text-decoration: underline;
+		color: var(--foreground);
 	}
+
+	a:hover {
+		color: var(--accent);
+	} */
+
+	/* footer {
+		position: fixed;
+  	 	left: 20px;
+		right: 20px;
+   		bottom: 20px;
+		padding-top: 20px;
+		padding-left: 20px;
+		margin-top: 40px;
+		border-top: 2px solid var(--accent);
+		font-size: 0.8rem;
+	} */
+
+	/* body {
+	padding: 20px;
+    max-width: 1024px;
+    background-color: var(--background);
+	color: var(--foreground);
+	accent-color: var(--accent);
+	font-family: var(--font-mono);
+	font-weight: normal;
+	font-size: 1.2rem;
+	} */
 </style>
