@@ -13,16 +13,16 @@ import '../styles/global.css';
 	</head>
 	<body>
 		<nav class="pl-[20px] pt-[10px] pb-[10px] mt-[20px] mb-[20px] border-t-2 border-b-2 border-solid border-(--accent)">
-			<a class="text-(--foreground) hover:text-(--accent)"> |
-			<a href="/">home</a> |
-			<a href="/about">about me</a> |
-			<a href="/projects">projects</a> |
-			</a>
+			<p> |
+			<a href="/" class="text-(--foreground) hover:text-(--accent)">home</a> |
+			<a href="/about" class="text-(--foreground) hover:text-(--accent)">about me</a> |
+			<a href="/projects" class="text-(--foreground) hover:text-(--accent)">projects</a> |
+			</p>
 		</nav>
 		<slot />
 	</body>
 	<footer class="fixed left-[20px] right-[20px] bottom-[20px] pt-[20px] mt-[40px] border-t-2 border-solid border-(--accent) text-[0.8rem]">
-	made by yours truly, <u>kyhri</u>. source code on <a class="underline decoration-solid" href="https://github.com/kyhrii/placeholder">github</a>
+	made by yours truly, <u>kyhri</u>. source code on <a class="underline decoration-solid" href="https://github.com/kyhrii/landing-page">github</a>
 </footer>
 </html>
 
@@ -59,4 +59,15 @@ import '../styles/global.css';
 	font-weight: normal;
 	font-size: 1.2rem;
 	} */
+</style>
+<style>
+    a:hover {
+        color: var(--accent);
+        text-shadow: 0px 0px 20px var(--accent),0px 0px 20px var(--accent);
+    }
+
+    a {
+        text-decoration: underline;
+        color: var(--foreground);
+    }
 </style>
